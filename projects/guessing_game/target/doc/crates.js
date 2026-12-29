@@ -1,0 +1,2 @@
+window.ALL_CRATES = [{"c":"cfg_if"},{"c":"getrandom"},{"c":"guessing_game"},{"c":"libc"},{"c":"ppv_lite86"},{"c":"rand"},{"c":"rand_chacha"},{"c":"rand_core"},{"c":"zerocopy"}];
+//{"start":21,"fragment_lengths":[14,18,22,13,19,13,20,18,17]}

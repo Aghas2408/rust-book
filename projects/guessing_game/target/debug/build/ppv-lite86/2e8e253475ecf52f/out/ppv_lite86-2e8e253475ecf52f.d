@@ -1,0 +1,10 @@
+/Users/aghasiseyranyan/Desktop/rust-book/projects/guessing_game/target/debug/build/ppv-lite86/2e8e253475ecf52f/out/ppv_lite86-2e8e253475ecf52f.d: /Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/lib.rs /Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/soft.rs /Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/types.rs /Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/generic.rs
+
+/Users/aghasiseyranyan/Desktop/rust-book/projects/guessing_game/target/debug/build/ppv-lite86/2e8e253475ecf52f/out/libppv_lite86-2e8e253475ecf52f.rlib: /Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/lib.rs /Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/soft.rs /Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/types.rs /Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/generic.rs
+
+/Users/aghasiseyranyan/Desktop/rust-book/projects/guessing_game/target/debug/build/ppv-lite86/2e8e253475ecf52f/out/libppv_lite86-2e8e253475ecf52f.rmeta: /Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/lib.rs /Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/soft.rs /Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/types.rs /Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/generic.rs
+
+/Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/lib.rs:
+/Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/soft.rs:
+/Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/types.rs:
+/Users/aghasiseyranyan/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ppv-lite86-0.2.21/src/generic.rs:
